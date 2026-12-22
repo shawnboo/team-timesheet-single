@@ -109,3 +109,23 @@ data/
 内嵌前端包含 Apache ECharts、zrender 及其适用许可声明，详情见 [THIRD_PARTY_NOTICES.txt](THIRD_PARTY_NOTICES.txt)。感谢相关开源项目。
 
 本仓库未声明主程序自身的开源许可证；如无明确许可，默认保留所有权利。第三方组件仍受各自许可条款约束。
+
+## 工具预览
+
+./基础维护.png
+
+./排班界面.png
+
+./工时登记.png
+
+./假期管理.png
+
+./数据统计.png
+
+./切换编辑界面.png
+
+./超级用户权限编辑界面.png
+
+./手工工时记录及分配.png
+
+./用户编辑日志.png
